@@ -1,17 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
-<!-- Documentation for the DifSets package.
--->
-
-<!DOCTYPE Book SYSTEM "gapdoc.dtd">
-
-<Book Name="DifSets">
-
-<#Include SYSTEM "title.xml">
-
-<TableOfContents/>
-
-<Body>
   <Chapter> <Heading>Definitions</Heading>
     <Section> <Heading>Difference Sets</Heading>
       A <M>\langle v, k, \lambda \rangle</M>-difference set is a nonempty proper subset <M>D</M> of a finite group <M>G</M> such that <M>|G| = v</M>, <M>|D| = k</M>, and each nonidentity element of <M>G</M> can be written as <M>d_id_j^{-1}</M> for <M>d_i, d_j \in D</M> in exactly <M>\lambda</M> different ways.
@@ -272,6 +258,3 @@
       Some testing suggests that coding pieces of the algorithm in C could give one or two orders of magnitude of speedup, but even further speedup is required to make the search feasible, so some other improvements, either in theory or implementation, are needed as well.
     </Section>
   </Chapter>
-</Body>
-
-</Book>
