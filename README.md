@@ -31,7 +31,7 @@ after which the DifSets banner should appear on the screen.
 
 ## Tests
 
-After installation, basic tests of the package can by performed by running
+After installation, basic tests of the package can be performed by running
 
     gap> TestPackage("difsets");
 

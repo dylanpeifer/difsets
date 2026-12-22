@@ -15,7 +15,7 @@
 ##  <Func Name="RefiningSeries" Arg="G"/>
 ##
 ##  <Description>
-##  Returns a normal series for group <A>G</A>. Current implementation
+##  Returns a normal series for group <A>G</A>. The current implementation
 ##  produces a chief series through a nontrivial normal subgroup of smallest
 ##  possible size in <A>G</A>.
 ##
@@ -40,7 +40,7 @@ DeclareGlobalFunction( "RefiningSeries" );
 ##  <Description>
 ##  Returns a list of the possible sizes of difference sets in group
 ##  <A>G</A>. Only the smaller of any pair of complementary sizes is
-##  returned, and the trivial size 1 is never included. Current
+##  returned, and the trivial size 1 is never included. The current
 ##  implementation simply returns all values of k such that lambda = 
 ##  k(k-1)/(v-1) is an integer, where v is the order of <A>G</A>, and the
 ##  resulting parameters v, k, lambda pass the Bruck-Ryser-Chowla test.
