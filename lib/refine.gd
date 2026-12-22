@@ -85,7 +85,7 @@ DeclareGlobalFunction( "NrAllRefinedSets" );
 ##  <A>G</A> mod its normal subgroup <A>N</A>. At least one member of each
 ##  equivalence class that would appear in the set of all preimages will be
 ##  returned, but all preimage difference sets may not appear. Difference
-##  sums in <A>difsums</A> are all assumed to be the same size. Current
+##  sums in <A>difsums</A> are all assumed to be the same size. The current
 ##  implementation forces the choice of an identity element when possible.
 ##
 ##  <Example><![CDATA[
@@ -213,7 +213,7 @@ DeclareGlobalFunction( "NrAllRefinedSums" );
 ##  that would appear in the set of all preimages will be returned, but all
 ##  preimage difference sums may not appear. The subgroup <A>N2</A> must be
 ##  contained in <A>N1</A> and difference sums in <A>difsums</A> are all
-##  assumed to be the same size. Current implementation forces a choice
+##  assumed to be the same size. The current implementation forces a choice
 ##  of nonzero identity coefficient when possible.
 ##
 ##  <Example><![CDATA[
